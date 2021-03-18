@@ -1,1 +1,0 @@
-For feature and design references the [RTI Finance app](https://www.microsoft.com/en-us/p/rti-finance/9wzdncrdrkvc?cid=msft_web_chart&activetab=pivot:overviewtab#), for windows, will be used.
