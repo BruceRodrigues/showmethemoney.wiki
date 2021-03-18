@@ -1,2 +1,2 @@
-[Hero Patterns - A collection of repeatable SVG background patterns for you to use on your web projects](https://www.heropatterns.com/)
-[Heroicons - Beautiful hand-crafted SVG icons](https://heroicons.com/)
+- [Hero Patterns - A collection of repeatable SVG background patterns for you to use on your web projects](https://www.heropatterns.com/)  
+- [Heroicons - Beautiful hand-crafted SVG icons](https://heroicons.com/)
